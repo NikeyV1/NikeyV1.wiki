@@ -20,4 +20,8 @@ The _Power Beacon_ is used to revive players from death ban
 
 ## Fire Stone
 
-Ability 1
+#### Ability 1 :
+Ability 1 spawn a zone around the player dealing damage and setting entitys on fire
+
+#### Ability 2 :
+Ability 2 
