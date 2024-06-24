@@ -1,0 +1,2 @@
+# Stone SMP plugin wiki
+
