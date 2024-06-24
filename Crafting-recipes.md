@@ -1,4 +1,3 @@
-# Crafting recipes
 
 ## Soul of Strenght
 ![Soulofstrenght](https://github.com/NikeyV1/NikeyV1/assets/130069847/af495864-9078-402b-9678-f2cfcf99180a)
