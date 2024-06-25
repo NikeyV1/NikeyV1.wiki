@@ -1,4 +1,4 @@
-****“Level” is the level at which the stone is currently at meant!****
+****“Level” is the level at which the stone is before at meant!****
 
 ### Level 1 & 2
 > ****Experience requirement****: 5 level
