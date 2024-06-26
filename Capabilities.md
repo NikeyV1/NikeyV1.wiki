@@ -18,10 +18,16 @@ The _Power Beacon_ is used to revive players from death ban
 ---
 # Stone Capabilities
 
+####All abilities are the ones that are weakest so ability 1 is level 10
+
 ## Fire Stone
 
 #### Ability 1 :
-Ability 1 spawn a zone around the player dealing damage and setting entitys on fire
+Ability 1 spawns a zone around the player dealing 2 damage and setting entitys on fire
 
 #### Ability 2 :
-Ability 2 
+Ability 2 creates an helix around the player reducing damage taken from entities by 20% and 20% of damage dealt as thorns.
+Also reducing Explosion damage by 25% and everything else also by 20% 
+
+### Master Ability: 
+The Master Ability nukes players from the sky with 38 fireballs with an explosion power of 3.4. However, no blocks break
