@@ -18,7 +18,7 @@ The _Power Beacon_ is used to revive players from death ban
 ---
 # Stone Capabilities
 
-####All abilities are the ones that are weakest so ability 1 is level 10
+#### All abilities are the ones that are weakest so ability 1 is level 10
 
 ## Fire Stone
 
@@ -30,4 +30,39 @@ Ability 2 creates an helix around the player reducing damage taken from entities
 Also reducing Explosion damage by 25% and everything else also by 20% 
 
 ### Master Ability: 
-The Master Ability nukes players from the sky with 38 fireballs with an explosion power of 3.4. However, no blocks break
+The Master Ability nukes players from the sky with 38 fireballs with an explosion power of 3.4.              
+However, no blocks break
+
+## Electric Stone
+
+#### Ability 1 :
+Ability 1 spawns 20 lightnings and one every second dealing 10 damage and setting entitys on fire for 8 seconds 
+
+#### Ability 2 :
+Ability 2 stunnes entitys for 5 seconds, while stunned entities take 40% more damage
+
+### Master Ability: 
+The Master Ability spawns a zone with a 5 block radius which knocks away and deals damage to any entity that enters it
+
+## Water Stone
+
+#### Ability 1 :
+Ability 1 spawns fountain healing you and your teammates for 3 hearts every 1,5 seconds if they are within an 8 block radius of the fountain.         
+It also damages everyone else by 2 hearts 
+
+#### Ability 2 :
+Ability 2 sends a water beam up to 30 blocks and who ever it hits gets 35% of their health dealt as true damage, spawns a explosion with power 1 on the hitted entity and also giving them weakness one 
+
+### Master Ability: 
+The Master Ability spawns a tornado damaging everyone in them by 5 hearts everytime they get thrown around
+
+## Frozen Stone
+
+#### Ability 1 :
+Ability 1 shoots 3 snowballs in the direction you are looking every 1,5 seconds and on whoever it lands takes 12 damage, 8 seconds freezing, slowness 2 and they can not jump
+
+#### Ability 2 :
+Ability 2 damages all entities in a 40 block radius, giving them 6 seconds of freezing, giving them slowness 3 and blindness 1 and making that they can not teleport for 20 seconds
+
+### Master Ability: 
+The Master Ability makes you able to shoot 4 frozen daggers 5 times dealing massive amounts of damage and having a 50% chance of giving a random negativ effect on hitting a entity 
