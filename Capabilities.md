@@ -66,3 +66,14 @@ Ability 2 damages all entities in a 40 block radius, giving them 6 seconds of fr
 
 ### Master Ability: 
 The Master Ability makes you able to shoot 4 frozen daggers 5 times dealing massive amounts of damage and having a 50% chance of giving a random negativ effect on hitting a entity 
+
+## Undead Stone
+
+#### Ability 1 
+Killing a mob that isn’t a boss absorbs its its soul. The killed mob can now be spawned whenever you want.
+
+#### Ability 2 :
+Ability 2
+
+### Master Ability: 
+The Master Ability 
