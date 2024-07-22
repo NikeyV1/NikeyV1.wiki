@@ -81,3 +81,14 @@ The Master Ability spawns a buffed Giant.
 If the Giant’s health drops below 100 hp, it teleports 50 blocks up, enters a second phase with invisibility and glowing effects, and has its health set to 200. In this phase, it deals extra damage when landing.
 
 Projectiles from other abilities can still damage the Giant. It despawns after 10 minutes.
+
+## Holy Stone
+
+#### Ability 1 :
+Ability 1 increases the player’s maximum health based on the number of nearby entities, up to a maximum of 30. After 30 seconds, the player’s maximum health is reset to the standard value of 20.
+
+#### Ability 2 :
+Ability 2 inflicts armor-based damage, multiplied by 2.1 and plus 5 points for players or 10 points for other entities, and grants regeneration for 20 seconds based on the number of nearby players (Level 0 for 1, Level 1 for 2-4, Level 2 for more than 4).
+
+### Master Ability: 
+The Master Ability 
