@@ -73,7 +73,11 @@ The Master Ability makes you able to shoot 4 frozen daggers 5 times dealing mass
 Killing a mob that isn’t a boss absorbs its its soul. The killed mob can now be spawned whenever you want.
 
 #### Ability 2 :
-Ability 2
+This ability spawns enhanced Zombies or Zombie Villagers near the player every 0.5 seconds for 20 seconds. These monsters obey the player and have increased damage, absorption, and fire resistance effects.
 
 ### Master Ability: 
-The Master Ability 
+The Master Ability spawns a Giant with 500 health, regeneration, jump boost, and knockback resistance at the player’s location.
+
+If the Giant’s health drops below 100, it teleports 50 blocks up, enters a second phase with invisibility and glowing effects, and has its health set to 200. In this phase, it deals extra damage when landing.
+
+Projectiles from other abilities can still damage the Giant. It despawns after 10 minutes.
