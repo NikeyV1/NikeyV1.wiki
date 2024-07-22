@@ -76,7 +76,7 @@ Killing a mob that isn’t a boss absorbs its its soul. The killed mob can now b
 This ability spawns enhanced Zombies or Zombie Villagers near the player every 0.5 seconds for 20 seconds. These monsters obey the player and have increased damage, absorption, and fire resistance effects.
 
 ### Master Ability: 
-The Master Ability spawns a Giant with 500 health, regeneration, jump boost, and knockback resistance at the player’s location.
+The Master Ability spawns a buffed Giant.
 
 If the Giant’s health drops below 100, it teleports 50 blocks up, enters a second phase with invisibility and glowing effects, and has its health set to 200. In this phase, it deals extra damage when landing.
 
