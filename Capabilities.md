@@ -92,3 +92,14 @@ Ability 2 inflicts armor-based damage, multiplied by 2.1 and plus 5 points for p
 
 ### Master Ability: 
 The Master Ability allows players to select others in a special inventory and grant them buffs. When a selected player damages another player, the attacker heals for 50% of the damage dealt. Upon closing the inventory, the selected players receive a strength buff for 30 seconds, and their health and hunger are fully restored. During the buff duration, the buffed players are only visible to other buffed players.
+
+## Ghost Stone
+
+#### Ability 1 :
+Ability 1 makes you fully invisible for everyone. increases your damage by 10%.. After five hits, the player becomes visible
+
+#### Ability 2 :
+Ability 2 engages the user in a 1 vs 1 duel.Both players becomes invisible and are prevented from gliding or teleporting. During the duel, the user steals health from the opponent and heals themselves. Both players are hidden from others until the duel ends and visibility is restored.
+
+### Master Ability: 
+The Master Ability 
