@@ -18,6 +18,8 @@ The _Power Beacon_ is used to revive players from death ban
 ---
 # Stone Capabilities
 
+Here are the changes for each upgrade: [Ability List](https://github.com/NikeyV1/NikeyV1/blob/master/StoneSMPAbility%20List.pdf)
+
 #### All abilities are the ones that are weakest so ability 1 is level 10
 
 ## Fire Stone
