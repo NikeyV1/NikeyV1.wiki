@@ -1,0 +1,1 @@
+Here are the changes for each upgrade: [Ability List](https://github.com/NikeyV1/NikeyV1/blob/master/StoneSMPAbility%20List.pdf)
