@@ -96,7 +96,7 @@ The Master Ability allows players to select others in a special inventory and gr
 ## Ghost Stone
 
 #### Ability 1 :
-Ability 1 makes you fully invisible for everyone. increases your damage by 10%.. After five hits, the player becomes visible
+Ability 1 makes you fully invisible for everyone. increases your damage by 10%.. After five hits or After 20 sek, the player becomes visible
 
 #### Ability 2 :
 Ability 2 engages the user in a 1 vs 1 duel.Both players becomes invisible and are prevented from gliding or teleporting. During the duel, the user steals health from the opponent and heals themselves. Both players are hidden from others until the duel ends and visibility is restored.
