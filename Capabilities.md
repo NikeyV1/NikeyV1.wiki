@@ -105,3 +105,14 @@ Ability 2 engages the user in a 1 vs 1 duel. Both players becomes invisible and 
 
 ### Master Ability: 
 The Master Ability launches the player into the air and, upon landing, they receive 15 seconds of buffs, including a damage increase to 3 points per hit, speed and haste effects that allow normal movement, mining, and attacking speed, and invisibility. During this time, 50% of incoming hits will miss, and everything in the world slows down by 50%. Smoke particles will appear wherever the player moves, and nearby enemies are inflicted with Wither and other negative effects.
+
+
+## Inferno Blade
+
+The **Inferno Blade** is a Netherite sword with **Sharpness VII** and two modes: red and aqua. The player can switch between these modes by sneaking and right-clicking.
+
+- **Red Mode:** When activated with a right-click, the Inferno Blade selects up to 6 nearby living entities within a 30-block radius. These entities are temporarily frozen for 5 seconds and affected by a darkness effect. The player is teleported to each of these entities, dealing damage. After the teleportation sequence is complete, the player is returned to their original location.(45 sek cooldown)
+
+- **Aqua Mode:** When activated with a right-click, the player can teleport up to 8 blocks away to the targeted location. An explosion with a power of **1.7** is triggered at the destination point, dealing damage to nearby entities. (6 sek cooldown)
+
+The sword's **Sharpness VII** enchantment greatly increases its damage output, making it an extremely powerful weapon in combat.
