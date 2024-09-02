@@ -115,4 +115,3 @@ The **Inferno Blade** is a Netherite sword with **Sharpness VII** and two modes:
 
 - **Aqua Mode:** When activated with a right-click, the player can teleport up to 8 blocks away to the targeted location. An explosion with a power of **1.7** is triggered at the destination point, dealing damage to nearby entities. (6 sek cooldown)
 
-The sword's **Sharpness VII** enchantment greatly increases its damage output, making it an extremely powerful weapon in combat.
