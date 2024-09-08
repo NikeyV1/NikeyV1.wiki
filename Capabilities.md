@@ -113,5 +113,5 @@ The **Inferno Blade** is a Netherite sword with **Sharpness VII** and two modes:
 
 - **Red Mode:** When activated with a right-click, the Inferno Blade selects up to 6 nearby living entities within a 30-block radius. These entities are temporarily frozen for 8 seconds and affected by a darkness effect. The player is teleported to each of these entities, dealing damage. After the teleportation sequence is complete, the player is returned to their original location.(45 sek cooldown)
 
-- **Aqua Mode:** When activated with a right-click, the player can teleport up to 8 blocks away to the targeted location. An explosion with a power of **1.7** is triggered at the destination point, dealing damage to nearby entities. (6 sek cooldown)
+- **Aqua Mode:** When activated with a right-click, the player can teleport up to 8 blocks away to the targeted location. An explosion with a power of **1.8** is triggered at the destination point, dealing damage to nearby entities. (6 sek cooldown)
 
