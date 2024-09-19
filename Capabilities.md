@@ -82,7 +82,7 @@ The Master Ability spawns a buffed Giant.
 
 If the Giant’s health drops below 100 hp, it teleports 50 blocks up, enters a second phase with invisibility and glowing effects, and has its health set to 200. In this phase, it deals extra damage when landing.
 
-Projectiles from other abilities can still damage the Giant. It despawns after 10 minutes.
+Projectiles from other abilities can still damage the Giant. It despawns after 5 minutes.
 
 ## Holy Stone
 
