@@ -61,7 +61,7 @@ The Master Ability spawns a unstable tornado damaging everyone in them by 5 hear
 ## Frozen Stone
 
 #### Ability 1 :
-Ability 1 shoots 3 snowballs in the direction you are looking every 1,5 seconds and on whoever it lands takes 12 damage, 8 seconds freezing, slowness 2 and they can not jump
+Ability 1 shoots 3 snowballs in the direction you are looking every 1,5 seconds and on whoever it lands takes 12 damage, 8 seconds freezing, slowness 2
 
 #### Ability 2 :
 Ability 2 damages all entities in a 40 block radius, giving them 6 seconds of freezing, giving them slowness 3 and blindness 1 and making that they can not teleport for 20 seconds
