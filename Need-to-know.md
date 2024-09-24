@@ -1,7 +1,5 @@
 ## Commands:
 
-***
-
 ### Attack Command:
 The attack command tells your stone what it should attack. 
 
@@ -24,7 +22,6 @@ Your stone will see trusted players as teammates so it won’t attack them.
 
 ### Board Command:
 The Board command is used to enable and disable the scoreboard for yourself.
-***
 
 
 
