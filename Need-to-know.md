@@ -1,4 +1,8 @@
-## Attack command:
+## Commands:
+
+***
+
+### Attack Command:
 The attack command tells your stone what it should attack. 
 
 There are 4 modes: _All_, _Monsters and Players_, _Monsters_, _Players_.
@@ -7,6 +11,22 @@ As an Example, if you set the "attack" to _Monsters_ and use the Fire stone abil
 
 
 ***
+
+### Stone Command:
+The Stone command is used to give the player a stone.
+The purpose of this is so that you can make a test server to test out the stones.
+***
+
+### Trust Command:
+The Trust command is used to Trust player.
+Your stone will see trusted players as teammates so it won’t attack them.
+***
+
+### Board Command:
+The Board command is used to enable and disable the scoreboard.
+***
+
+
 
 ## Dying
 
