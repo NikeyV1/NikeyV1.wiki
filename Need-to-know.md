@@ -23,7 +23,7 @@ Your stone will see trusted players as teammates so it won’t attack them.
 ***
 
 ### Board Command:
-The Board command is used to enable and disable the scoreboard.
+The Board command is used to enable and disable the scoreboard for yourself.
 ***
 
 
@@ -32,7 +32,7 @@ The Board command is used to enable and disable the scoreboard.
 
 If the player dies their stone level is reduced by one.
 
-If the player dies while having the elemental stone the dragon egg will drop at the death location and their stone level is reduced by one.
+If the player dies while having the elemental stone, the dragon egg will drop at the death location and their stone level is reduced by one.
 
 If the player stone level is 10 or higher the killer receives a _Soul of strength_ .
 
