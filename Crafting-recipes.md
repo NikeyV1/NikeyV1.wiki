@@ -22,6 +22,6 @@
 [Uses](https://github.com/NikeyV1/NikeyV1/wiki/Capabilities#power-beacon)
 
 ## Stone Switcher
-![Swapper](https://github.com/NikeyV1/NikeyV1/assets/130069847/9286aea6-75ac-4f99-980b-503917d021c6)
+![StoneSwitcher](https://github.com/user-attachments/assets/94657e9a-701e-41b2-924a-8cfcb1a57350)
 
 [Uses](https://github.com/NikeyV1/NikeyV1/wiki/Capabilities#stone-switcher)
