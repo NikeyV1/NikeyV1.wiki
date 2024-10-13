@@ -93,7 +93,7 @@ Ability 1 increases the player’s maximum health based on the number of nearby 
 Ability 2 inflicts armor-based damage, multiplied by 1.8 and plus 5 points for players or 10 points for other entities, and grants regeneration for 20 seconds based on the number of nearby players (Level 0 for 1, Level 1 for 2-4, Level 2 for more than 4).
 
 ### Master Ability: 
-The Master Ability allows players to select others in a special inventory and grant them buffs. Upon closing the inventory, the selected players receive a buff for 30 seconds, which gives the player strenght 1, their health and hunger are fully restored. When a selected player damages another player, the attacker heals for 50% of the damage dealt. During the buff duration, the buffed players are only visible to other buffed players.
+The Master Ability allows players to select others in a special inventory and grant them buffs. Upon closing the inventory, the selected players receive a buff for 30 seconds, which gives the player strenght 1, their health and hunger are fully restored. When a selected player damages another player, the attacker heals for 50% of the damage dealt. For 15 seconds the buffed players are only visible to other buffed players.
 
 ## Ghost Stone
 
