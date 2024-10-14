@@ -56,7 +56,7 @@ It also damages everyone else by 2 hearts
 Ability 2 sends a water beam up to 30 blocks and who ever it hits gets 35% of their health dealt as true damage, spawns a explosion with power 1 on the hitted entity and also giving them weakness one 
 
 ### Master Ability: 
-The Master Ability spawns a unstable tornado damaging everyone in them by 5 hearts and removing their ability to teleport for 10 seconds everytime they get thrown around
+The Master Ability spawns a tornado damaging everyone in it by 5 hearts and removing their ability to teleport for 3 seconds everytime they get thrown around
 
 ## Frozen Stone
 
