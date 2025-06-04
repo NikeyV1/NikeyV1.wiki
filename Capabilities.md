@@ -109,7 +109,7 @@ The Master Ability launches the player into the air and, upon landing, they rece
 ## Nature Stone
 
 #### Ability 1:  
-Ability 1 roots enemies within a 9-block radius, dealing damage over time.  
+Ability 1 roots enemies within a 8-block radius, dealing damage over time.  
 Rooted enemies cannot move, receive blindness and poison effects, and the roots explode mildly at the end.
 
 #### Ability 2:  
