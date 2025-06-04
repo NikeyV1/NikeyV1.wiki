@@ -106,6 +106,21 @@ Ability 2 engages the user in a 1 vs 1 duel. Both players are prevented from gli
 ### Master Ability: 
 The Master Ability launches the player into the air and, upon landing, they receive 15 seconds of buffs, including a damage increase to 3 points per hit, speed and haste effects that allow normal movement, mining, and attacking speed, and invisibility. During this time, 50% of incoming hits will miss, and everything in the world slows down by 50%. Smoke particles will appear wherever the player moves, and nearby enemies are inflicted with Wither and other negative effects.
 
+## Nature Stone
+
+#### Ability 1:  
+Ability 1 roots enemies within a 9-block radius, dealing damage over time.  
+Rooted enemies cannot move, receive blindness and poison effects, and the roots explode mildly at the end.
+
+#### Ability 2:  
+Ability 2 teleports the player behind the nearest enemy and deals two true damage hits of 6 hearts each.  
+The player heals 6 hearts with each hit, applies weakness and nausea to the target, and knocks back nearby enemies.  
+The player also gains Strength, Resistance, Speed, and Fire Resistance buffs for 60 seconds.
+
+### Master Ability:  
+The Master Ability creates a Sanctuary Zone with a 30-block radius that heals allies and grants buffs (Strength, Speed, Fire Resistance, Regeneration).  
+Players inside the zone can be resurrected once.  
+The zone lasts 30 seconds.
 
 ## Inferno Blade
 
