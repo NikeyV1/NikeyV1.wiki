@@ -106,6 +106,18 @@ Ability 2 engages the user in a 1 vs 1 duel. Both players are prevented from gli
 ### Master Ability: 
 The Master Ability launches the player into the air and, upon landing, they receive 15 seconds of buffs, including a damage increase to 3 points per hit, speed and haste effects that allow normal movement, mining, and attacking speed, and invisibility. During this time, 50% of incoming hits will miss, and everything in the world slows down by 50%. Smoke particles will appear wherever the player moves, and nearby enemies are inflicted with Wither and other negative effects.
 
+## Air Stone
+
+#### Ability 1:  
+Activates a gliding mode that lets the player fly forward through the air with increased speed. The glide lasts for 15 seconds. While gliding, the player is immune to fall and collision damage. When the glide ends, the player slams into the ground, triggering a shockwave based on the damage taken mid-air.
+
+#### Ability 2:  
+Fires a focused air beam in a straight line, dealing damage and pulling hit enemies toward the player. The beam has a range of 20 blocks. If the player looks down and hits a block while activating the ability, up to 5 consecutive air bursts can be triggered. Afterwards, a cooldown is applied.
+
+### Master Ability:  
+The player starts charging a powerful air wave. A boss bar shows the charge progress. The wave can be released at any time or after 60 seconds. When activated, a series of semicircular air attacks is unleashed, hitting enemies in a 15-block radius. Damage scales with charge time, and all affected enemies are knocked back.
+
+
 ## Nature Stone
 
 #### Ability 1:  
