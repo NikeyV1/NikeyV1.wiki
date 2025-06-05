@@ -117,6 +117,15 @@ Fires a focused air beam in a straight line, dealing damage and pulling hit enem
 ### Master Ability:  
 The player starts charging a powerful air wave. A boss bar shows the charge progress. The wave can be released at any time or after 60 seconds. When activated, a series of semicircular air attacks is unleashed, hitting enemies in a 15-block radius. Damage scales with charge time, and all affected enemies are knocked back.
 
+---
+
+### Passive Abilities:
+
+- **Knockback Resistance (Unlocked at Level 3):**  
+  The player has a 3% chance to completely ignore knockback when hit by other entities.
+
+- **Shockwave Slam (Unlocked at Level 7):**  
+  If the player hits the ground while not gliding, all fall damage is negated. Instead, a shockwave is triggered that damages and knocks back nearby enemies. The shockwave's radius and damage scale with the fall distance.
 
 ## Nature Stone
 
