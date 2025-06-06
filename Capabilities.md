@@ -117,6 +117,25 @@ Ability 2 inflicts armor-based damage, multiplied by 1.8 and plus 5 points for p
 ### Master Ability: 
 The Master Ability allows players to select others in a special inventory and grant them buffs. Upon closing the inventory, the selected players receive a buff for 30 seconds, which gives the player strenght 1, their health and hunger are fully restored. When a selected player damages another player, the attacker heals for 50% of the damage dealt. For 15 seconds the buffed players are only visible to other buffed players.
 
+---
+
+### Passive Abilities:
+
+- **Blessed Regeneration (Unlocked at Level 3):**  
+  Increases all healing the player receives:
+
+  - **Level 3:** +0.2 extra healing  
+  - **Level 4:** +0.3 extra healing  
+  - **Level 5:** +0.4 extra healing  
+  - **Level 6+:** +0.5 extra healing
+
+- **Armor Restoration (Unlocked at Level 7):**  
+  Gradually repairs the player's equipped armor over time.
+
+  - **Level 7:** Repairs one random armor piece every 2 seconds  
+  - **Level 8:** Repairs one random armor piece every second
+  - **Level 9+:** Repairs one random armor piece every 0.5 seconds
+
 ## Ghost Stone
 
 #### Ability 1 :
