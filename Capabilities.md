@@ -46,6 +46,23 @@ Ability 2 stunnes entitys for 5 seconds, while stunned entities take 40% more da
 ### Master Ability: 
 The Master Ability spawns a zone with a 5 block radius which knocks away and deals damage to any entity that enters it
 
+---
+
+### Passive Abilities:
+
+**Speed Boost (Unlocked at Level 3):**              
+  You move faster on foot
+  - Level 3: Walk Speed +5 %  
+  - Level 4: Walk Speed +10 %  
+  - Level 5: Walk Speed +15 %  
+  - Level 6+: Walk Speed +20 %
+
+**Attack Speed Boost (Unlocked at Level 7):**              
+  You attack faster with melee weapons
+  - Level 7: +2.5 % attack speed  
+  - Level 8: +5 % attack speed  
+  - Level 9+: +7.5 % attack speed
+
 ## Water Stone
 
 #### Ability 1 :
@@ -58,6 +75,24 @@ Ability 2 sends a water beam up to 30 blocks and who ever it hits gets 35% of th
 ### Master Ability: 
 The Master Ability spawns a tornado damaging everyone in it by 5 hearts and removing their ability to teleport for 3 seconds everytime they get thrown around
 
+---
+
+### Passive Abilities:
+
+- **Aquatic Adaptation (Unlocked at Level 3):**             
+  - Level 3: Take 50 % less damage from drowning  
+  - Level 4: 50 % chance to not lose air underwater  
+  - Level 5+: Breathe underwater permanently  
+
+- **Aqua Speed (Unlocked at Level 6):**                 
+  You gain Dolphin’s Grace permanently.  
+
+- **Fluid Force (Unlocked at Level 7):**               
+  Deal more melee damage while fighting in water
+  - Level 7: +8 % damage  
+  - Level 8: +16 % damage  
+  - Level 9+: +24 % damage  
+
 ## Frozen Stone
 
 #### Ability 1 :
@@ -68,6 +103,33 @@ Ability 2 damages all entities in a 40 block radius, giving them 6 seconds of fr
 
 ### Master Ability: 
 The Master Ability makes you able to shoot 4 frozen daggers 5 times dealing massive amounts of damage and having a 50% chance of giving a random negativ effect on hitting a entity 
+
+---
+
+### Passive Abilities:
+
+- **Ice Endurance (Unlocked at Level 3):**  
+  Reduces or nullifies freeze damage from powder snow:
+  
+  - **Level 3:** Takes 50% less freeze damage
+  - **Level 4+:** Immune to freeze damage  
+
+- **Snowfloat (Unlocked at Level 5):**  
+  Grants the ability to fly while standing in powder snow.
+
+- **Chill Boost (Unlocked at Level 6):**  
+  In cold biomes, increases flight speed while floating in snow:
+
+  - **Normal fly speed:** `0.1F`  
+  - **Cold biome boost:** `0.14F`
+
+- **Frost Regeneration (Unlocked at Level 7)**:                              
+  Regenerates health while inside powder snow
+
+  - **Level 7:** Regeneration I (1s duration)  
+  - **Level 8:** Regeneration II (1s duration)  
+  - **Level 9+:** Regeneration II (11s duration)
+
 
 ## Undead Stone
 
