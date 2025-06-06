@@ -147,6 +147,27 @@ Ability 2 engages the user in a 1 vs 1 duel. Both players are prevented from gli
 ### Master Ability: 
 The Master Ability launches the player into the air and, upon landing, they receive 15 seconds of buffs, including a damage increase to 3 points per hit, speed and haste effects that allow normal movement, mining, and attacking speed, and invisibility. During this time, 50% of incoming hits will miss, and everything in the world slows down by 50%. Smoke particles will appear wherever the player moves, and nearby enemies are inflicted with Wither and other negative effects.
 
+---
+
+### Passive Abilities:
+
+- **Cold Presence (Unlocked at Level 3+):**  
+  Nearby enemies are affected by a cold aura that slows their movement and reduces their mining speed.
+
+  - **Level 3:** 3-block radius  
+  - **Level 4:** 5-block radius  
+  - **Level 5+:** 8-block radius  
+
+- **Ethereal Shot (Unlocked at Level 6):**  
+  If an arrow is fired that is not critical, it vanishes before hitting the player.  
+
+- **Ghost Fade (Unlocked at Level 7+):**  
+  After a set number of hits, the next incoming attack misses.
+
+  - **Level 7:** Every 16th hit misses
+  - **Level 8:** Every 14th hit misses
+  - **Level 9+:** Every 12th hit misses
+
 ## Air Stone
 
 #### Ability 1:  
