@@ -143,6 +143,16 @@ The Master Ability creates a Sanctuary Zone with a 30-block radius that heals al
 Players inside the zone can be resurrected once.  
 The zone lasts 30 seconds.
 
+---
+
+### Passive Abilities:
+
+- **Forest Affinity (Unlocked at Level 3):**  
+  While standing in any biome with “forest” in its name, the player takes 5% less damage from all sources.
+
+- **Animal Bond (Unlocked at Level 6):**  
+  Every 3 seconds, if a passive animal (e.g., cow, sheep) is within a 5-block radius, the player regenerates 1 saturation point.
+
 ## Inferno Blade
 
 The **Inferno Blade** is a Netherite sword with **Sharpness VII** and two modes: red and aqua. The player can switch between these modes by sneaking and right-clicking.
