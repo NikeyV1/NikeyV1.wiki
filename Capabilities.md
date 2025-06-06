@@ -84,6 +84,28 @@ If the Giant’s health drops below 100 hp, it teleports 50 blocks up, enters a 
 
 Projectiles from other abilities can still damage the Giant. It despawns after 5 minutes.
 
+---
+
+### Passive Abilities:
+
+- **Rush (Unlocked at Level 3):**  
+  When the player kills a living entity, they enter the Rush state, granting the following effects based on level:
+
+  - **Level 3:**  
+    Gain Strength I and Speed I for 6 seconds. A red action bar message signals the state.
+
+  - **Level 4:**  
+    In addition, the player becomes invulnerable for the duration of Rush (6 seconds).
+
+  - **Level 5:**  
+    Upon killing, the player is fully healed and their hunger & saturation are restored to maximum.
+
+- **Undead Resistance (Unlocked at Level 6):**  
+  Reduces damage taken from undead mobs by 15%.
+
+- **Corrupted Strength (Unlocked at Level 7):**  
+  Increases melee damage against non-player entities by 7,5%
+
 ## Holy Stone
 
 #### Ability 1 :
