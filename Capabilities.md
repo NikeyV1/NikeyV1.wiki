@@ -52,8 +52,8 @@ However, no blocks break
 
 **Lava Resistance (Unlocked at Level 8):**              
   Reduces damage from lava
-  - **Level 8:** -20 % lava damage  
-  - **Level 9+:** -40 % lava damage  
+  - **Level 8:** -50 % lava damage  
+  - **Level 9+:** lava damage immunity
 
 ## Electric Stone
 
