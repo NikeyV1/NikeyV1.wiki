@@ -307,8 +307,17 @@ The zone lasts 30 seconds.
 - **Forest Affinity (Unlocked at Level 3):**  
   While standing in any biome with “forest” in its name, the player takes 5% less damage from all sources.
 
+  - **Level 3:** 5% damage reduction  
+  - **Level 4:** 10% damage reduction  
+  - **Level 5+:** 15% damage reduction
+
 - **Animal Bond (Unlocked at Level 6):**  
   Every 3 seconds, if a passive animal (e.g., cow, sheep) is within a 5-block radius, the player regenerates 1 saturation point.
+
+  - **Level 6:** 4 block radius  
+  - **Level 7:** 6 block radius  
+  - **Level 8:** 8 block radius  
+  - **Level 9+:** 10 block radius
 
 ## Inferno Blade
 
