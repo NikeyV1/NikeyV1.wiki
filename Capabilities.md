@@ -268,11 +268,21 @@ The player starts charging a powerful air wave. A boss bar shows the charge prog
 
 ### Passive Abilities:
 
-- **Knockback Resistance (Unlocked at Level 3):**  
-  The player has a 3% chance to completely ignore knockback when hit by other entities.
+**Knockback Resistance (Unlocked at Level 3):**
+The player has a chance to completely ignore knockback when hit by other entities.
 
-- **Shockwave Slam (Unlocked at Level 7):**  
-  If the player hits the ground while not gliding, all fall damage is negated. Instead, a shockwave is triggered that damages and knocks back nearby enemies. The shockwave's radius and damage scale with the fall distance.
+  - **Level 3:** 3% chance to ignore knockback  
+  - **Level 4:** 6% chance to ignore knockback  
+  - **Level 5:** 9% chance to ignore knockback  
+  - **Level 6+:** 12% chance to ignore knockback  
+
+**Shockwave Slam (Unlocked at Level 7):**
+If the player hits the ground while not gliding, all fall damage is negated. Instead, a shockwave is triggered that damages and knocks back nearby enemies. The shockwave's damage increases with the player's level.
+
+  - **Level 7:** Base shockwave damage (0.3)  
+  - **Level 8:** +33% increased damage (0.4)  
+  - **Level 9+:** +25% increased damage (0.5)  
+
 
 ## Nature Stone
 
