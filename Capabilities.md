@@ -186,7 +186,10 @@ Projectiles from other abilities can still damage the Giant. It despawns after 5
   Reduces damage taken from undead mobs by 15%.
 
 - **Corrupted Strength (Unlocked at Level 7):**  
-  Increases melee damage against non-player entities by 7,5%
+  Increases melee damage against non-player entities
+  - **Level 7:** +7.5 % damage  
+  - **Level 8:** +15 % damage  
+  - **Level 9+:** +22.5 % damage
 
 ## Holy Stone
 
