@@ -37,7 +37,7 @@ However, no blocks break
 
 ---
 
-### Passive Abilities
+### Passive Abilities:
 
 **Fire Resistance (Unlocked at Level 3):**              
   Reduces damage from fire and burning
