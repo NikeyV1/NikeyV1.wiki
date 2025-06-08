@@ -35,6 +35,23 @@ Also reducing Explosion damage by 25% and everything else also by 20%
 The Master Ability nukes players from the sky with 38 fireballs with an explosion power of 3.4.              
 However, no blocks break
 
+---
+
+### Passive Abilities
+
+#### Fire Resistance (Unlocked at Level 3)Reduces damage from fire and burning:
+- **Level 3:** -50 % fire & burn damage  
+- **Level 4+:** Immune to fire & burn damage  
+
+#### Nether Strength (Unlocked at Level 5)Increases melee damage while in the Nether:
+- **Level 5:** +7.5 % damage  
+- **Level 6:** +15 % damage  
+- **Level 7+:** +22.5 % damage
+
+#### Lava Resistance (Unlocked at Level 8)Reduces damage from lava:
+- **Level 8:** -20 % lava damage  
+- **Level 9+:** -40 % lava damage  
+
 ## Electric Stone
 
 #### Ability 1 :
