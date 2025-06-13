@@ -229,8 +229,8 @@ Ability 1 makes you fully invisible for everyone. increases your damage by 10%. 
 #### Ability 2 :
 Ability 2 engages the user in a 1 vs 1 duel. Both players are prevented from gliding or teleporting. During the duel, the user steals health from the opponent and heals themselves. Both players are hidden from others until the duel ends after 30 sek. and visibility is restored.
 
-### Master Ability: 
-The Master Ability launches the player into the air and, upon landing, they receive 15 seconds of buffs, including a damage increase to 3 points per hit, speed and haste effects that allow normal movement, mining, and attacking speed, and invisibility. During this time, 50% of incoming hits will miss, and everything in the world slows down by 50%. Smoke particles will appear wherever the player moves, and nearby enemies are inflicted with Wither and other negative effects.
+### Master Ability: **Dark Night**
+Triggers a dark phase where the world stays at night, nearby enemies are inflicted with blindness and glowing, and the player gains increased attack speed, mining speed, and movement speed. While active, the player becomes fully invisible for 1 second every time they take damage. Every hit has a 25% chance to make 25% more damage.
 
 ---
 
